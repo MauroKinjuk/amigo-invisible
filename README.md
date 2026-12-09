@@ -1,6 +1,12 @@
 # Amigo invisible
 
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-e65f73)](LICENSE)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f4b860?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com)
+[![TypeScript](https://img.shields.io/badge/TypeScript-backend-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+
 Aplicación web en español para organizar un sorteo de amigo invisible. Está pensada para funcionar sobre Cloudflare Workers y Cloudflare D1.
+
+![Captura de la pantalla principal de Amigo Invisible](docs/screenshot-home.jpg)
 
 ## Funcionalidades
 
